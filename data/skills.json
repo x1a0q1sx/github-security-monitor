@@ -18,7 +18,7 @@
       "stats": {
         "stars": 4,
         "installs": 65,
-        "downloads": 4482
+        "downloads": 4519
       },
       "scores": {
         "popularity": 6.5,
@@ -33,8 +33,44 @@
         "source:skillhub"
       ],
       "security_relevant": 0.85,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796103077790"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796216730954"
+    },
+    {
+      "id": "trailofbits/skills",
+      "name": "skills",
+      "display_name": "skills",
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
+      "description_cn": "用于安全研究、漏洞检测和审计工作流程的 Trail of Bits 技能",
+      "source": "github",
+      "repo_url": "https://github.com/trailofbits/skills",
+      "homepage": "https://github.com/trailofbits/skills",
+      "install": "npx skills add trailofbits/skills -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "agent-skills"
+      ],
+      "stats": {
+        "stars": 8599,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 8.0,
+        "freshness": 6.0,
+        "relevance": 6.0,
+        "final": 9.18
+      },
+      "reasons": [
+        "stars:8599",
+        "security:0.40",
+        "source:github"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-12-02T12:26:11Z"
     },
     {
       "id": "pentest-workbench",
@@ -53,7 +89,7 @@
       "stats": {
         "stars": 2,
         "installs": 37,
-        "downloads": 2768
+        "downloads": 2790
       },
       "scores": {
         "popularity": 5.0,
@@ -68,8 +104,42 @@
         "source:skillhub"
       ],
       "security_relevant": 1.0,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796090947276"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796211975335"
+    },
+    {
+      "id": "awesome-pentest",
+      "name": "Awesome Pentest",
+      "display_name": "Awesome Pentest",
+      "description": "Browse curated penetration testing resources and exploit databases. Use when planning security audits, researching vulns, or building toolkits.",
+      "description_cn": "浏览精选的渗透测试资源和漏洞利用数据库，用于规划安全审计、研究漏洞或构建工具包。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_xueyetianya/awesome-pentest",
+      "install": "npx skills add awesome-pentest -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 0,
+        "installs": 37,
+        "downloads": 2283
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 9.0,
+        "final": 8.98
+      },
+      "reasons": [
+        "installs:37",
+        "security:1.00",
+        "source:skillhub"
+      ],
+      "security_relevant": 1.0,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796200616420"
     },
     {
       "id": "go-security-vulnerability",
@@ -88,7 +158,7 @@
       "stats": {
         "stars": 2,
         "installs": 90,
-        "downloads": 3821
+        "downloads": 3827
       },
       "scores": {
         "popularity": 6.5,
@@ -103,76 +173,46 @@
         "source:skillhub"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796097708794"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796182397819"
     },
     {
-      "id": "skillscanner",
-      "name": "Skillscanner",
-      "display_name": "Skillscanner",
-      "description": "Security scanner for ClawHub skills from Gen Digital. Looks up skill safety via the scan API.",
-      "description_cn": "Gen Digital出品的ClawHub技能安全扫描器，通过扫描API查询技能安全性。",
-      "source": "skillhub",
-      "repo_url": "",
-      "homepage": "https://api.skillhub.cn/clawhub_rexshang/skillscanner",
-      "install": "npx skills add skillscanner -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [],
-      "stats": {
-        "stars": 12,
-        "installs": 314,
-        "downloads": 64722
-      },
-      "scores": {
-        "popularity": 8.0,
-        "freshness": 4.0,
-        "relevance": 6.0,
-        "final": 8.78
-      },
-      "reasons": [
-        "installs:314",
-        "stars:12",
-        "security:0.40",
-        "source:skillhub"
-      ],
-      "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796104584614"
-    },
-    {
-      "id": "CQR-Cybersecurity-LLC/insomnia-mcp",
-      "name": "insomnia-mcp",
-      "display_name": "insomnia-mcp",
-      "description": "Insomnia Offensive Security, SAST/Taint, 21k+ CVE, Web DAST & Internal Network Tunnel MCP Server (159 tools · Streamable HTTP + npx/uvx/Docker)",
-      "description_cn": "Insomnia 进攻性安全、SAST/Taint、21k+ CVE、Web DAST 和内部网络隧道 MCP 服务器（159 个工具·可流式 HTTP + npx/uvx/Docker）",
+      "id": "ibrahimabdallatif/appsec-review",
+      "name": "appsec-review",
+      "display_name": "appsec-review",
+      "description": "AI skill for Claude Code, Cursor and Codex that finds real security bugs in your code (IDOR, auth bypass, injection, payment flaws) and tries to disprove each one before reporting it, with the exploit path, a fix, CVSS 4.0 and SARIF.",
+      "description_cn": "Claude Code、Cursor 和 Codex 的 AI 技能，可发现代码中真正的安全错误（IDOR、身份验证绕过、注入、支付缺陷），并在报告之前尝试反驳每个错误，包括利用路径、修复、CVSS 4.0 和 SARIF。",
       "source": "github",
-      "repo_url": "https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp",
-      "homepage": "https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp",
-      "install": "npx skills add CQR-Cybersecurity-LLC/insomnia-mcp -g -y",
+      "repo_url": "https://github.com/ibrahimabdallatif/appsec-review",
+      "homepage": "https://github.com/ibrahimabdallatif/appsec-review",
+      "install": "npx skills add ibrahimabdallatif/appsec-review -g -y",
       "category": [
         "security"
       ],
       "tags": [
         "agent-skills",
+        "ai-agents",
+        "application-security",
         "appsec",
-        "claude",
+        "asvs",
+        "claude-code",
+        "code-review",
+        "codex",
         "cursor",
-        "cve",
-        "cybersecurity",
-        "dast",
+        "cvss",
         "devsecops",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "osint",
+        "llm-security",
+        "masvs",
+        "owasp",
         "pentesting",
+        "sarif",
         "sast",
-        "security"
+        "secure-code-review",
+        "security-review",
+        "threat-modeling"
       ],
       "stats": {
-        "stars": 2,
+        "stars": 3,
         "installs": 0,
         "downloads": 0
       },
@@ -183,60 +223,13 @@
         "final": 8.57
       },
       "reasons": [
-        "stars:2",
+        "stars:3",
         "security:1.00",
         "source:github"
       ],
       "security_relevant": 1.0,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-11-29T16:00:05Z"
-    },
-    {
-      "id": "security-guardian-pro",
-      "name": "Security Guardian Pro",
-      "display_name": "Security Guardian Pro",
-      "description": "企业级全栈安全审计专家（Skill + MCP Server 双模）。 当用户提到\"安全审计\"、\"安全检查\"、\"帮我检查漏洞\"、\"安全扫描\"、 \"看看有没有安全问题\"、\"渗透测试视角审查\"、\"依赖项安全\"、\"敏感信息检测\"、\"安全加固\"、 \"security review\"、\"audit security\"、\"dependency scan\"、\"hardcoded secrets\"、 \"cloud security\"、\"合规检查\"、\"供应链安全\"时应触发此技能。 四阶段漏洞挖掘流程：侦察→扫描→验证→报告，覆盖 OWASP Top 10、CWE Top 25、供应链安全、 云原生安全、敏感数据泄露、合规风险。内置无害化 PoC 验证与法律红线。 v1.1.1 新增：配套 MCP Server（npm: security-guardian-pro），提供 security_audit / scan_secrets / scan_injection 三个自动化审计工具，内置 17 条检测规则引擎。",
-      "description_cn": "企业级全栈安全审计专家（Skill + MCP Server 双模）。 当用户提到\"安全审计\"、\"安全检查\"、\"帮我检查漏洞\"、\"安全扫描\"、 \"看看有没有安全问题\"、\"渗透测试视角审查\"、\"依赖项安全\"、\"敏感信息检测\"、\"安全加固\"、 \"security review\"、\"audit security\"、\"dependency scan\"、\"hardcoded secrets\"、 \"cloud security\"、\"合规检查\"、\"供应链安全\"时应触发此技能。 四阶段漏洞挖掘流程：侦察→扫描→验证→报告，覆盖 OWASP Top 10、CWE Top 25、供应链安全、 云原生安全、敏感数据泄露、合规风险。内置无害化 PoC 验证与法律红线。 v1.1.1 新增：配套 MCP Server（npm: security-guardian-pro），提供 security_audit / scan_secrets / scan_injection 三个自动化审计工具，内置 17 条检测规则引擎。",
-      "source": "skillhub",
-      "repo_url": "",
-      "homepage": "https://api.skillhub.cn/user_4b225961/security-guardian-pro",
-      "install": "npx skills add security-guardian-pro -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "audit",
-        "mcp",
-        "owasp",
-        "sast",
-        "security",
-        "云原生",
-        "代码审计",
-        "供应链安全",
-        "合规",
-        "安全审计",
-        "渗透测试",
-        "漏洞扫描"
-      ],
-      "stats": {
-        "stars": 1,
-        "installs": 0,
-        "downloads": 1177
-      },
-      "scores": {
-        "popularity": 5.0,
-        "freshness": 4.0,
-        "relevance": 8.25,
-        "final": 8.52
-      },
-      "reasons": [
-        "stars:1",
-        "security:0.85",
-        "source:skillhub"
-      ],
-      "security_relevant": 0.85,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796091395217"
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-12-02T12:52:48Z"
     },
     {
       "id": "pentest-interactive",
@@ -260,7 +253,7 @@
       "stats": {
         "stars": 1,
         "installs": 14,
-        "downloads": 1086
+        "downloads": 1090
       },
       "scores": {
         "popularity": 5.0,
@@ -275,8 +268,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.85,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796088742552"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796175018129"
     },
     {
       "id": "cnnvd-cve-report-generator",
@@ -295,7 +288,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 584
+        "downloads": 587
       },
       "scores": {
         "popularity": 5.0,
@@ -308,8 +301,49 @@
         "source:skillhub"
       ],
       "security_relevant": 0.85,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796088711994"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796174995279"
+    },
+    {
+      "id": "openclaw-vulnerability-checker",
+      "name": "OpenClaw Vulnerability Checker",
+      "display_name": "OpenClaw Vulnerability Checker",
+      "description": "OpenClaw 安全漏洞检查与配置审计工具。用于检测当前 OpenClaw 版本存在的已知安全漏洞、公网访问安全风险，对比当前版本与最新版本的差异，获取漏洞详情、风险评估、配置审计和升级建议。使用场景：(1) 用户询问\"检查一下我的 OpenClaw 版本有什么安全漏洞\"，(2) 用户说\"检查 OpenClaw...",
+      "description_cn": "OpenClaw 安全漏洞检查与配置审计工具。用于检测当前版本已知安全漏洞和公网访问风险，对比版本差异，提供漏洞详情、风险评估、配置审计和升级建议。适用场景：(1) 用户询问检查 OpenClaw 版本安全漏洞，(2) 用户要求检查 OpenClaw 相关安全问题",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_hzzhuohui/openclaw-vulnerability-checker",
+      "install": "npx skills add openclaw-vulnerability-checker -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "cve",
+        "security",
+        "updates",
+        "version",
+        "vulnerability-checker"
+      ],
+      "stats": {
+        "stars": 2,
+        "installs": 29,
+        "downloads": 1584
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 8.25,
+        "final": 8.52
+      },
+      "reasons": [
+        "installs:29",
+        "stars:2",
+        "security:0.85",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.85,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796148394594"
     },
     {
       "id": "vulnerability-scanner",
@@ -328,7 +362,7 @@
       "stats": {
         "stars": 2,
         "installs": 75,
-        "downloads": 3342
+        "downloads": 3350
       },
       "scores": {
         "popularity": 6.5,
@@ -343,8 +377,43 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796097863550"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796182537536"
+    },
+    {
+      "id": "agent-bom-vulnerability-intel",
+      "name": "agent-bom vulnerability intel",
+      "display_name": "agent-bom vulnerability intel",
+      "description": "Use agent-bom to check package, SBOM, inventory, and agent dependency exposure against OSV, GitHub Security Advisories, NVD, EPSS, and CISA KEV with explicit...",
+      "description_cn": "使用 agent-bom 检查包、SBOM、库存和代理依赖的暴露，针对OSV、GitHub 安全公告、NVD、EPSS 和 CISA KEV，明确...",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_msaad00/agent-bom-vulnerability-intel",
+      "install": "npx skills add agent-bom-vulnerability-intel -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 2,
+        "installs": 42,
+        "downloads": 3258
+      },
+      "scores": {
+        "popularity": 6.5,
+        "freshness": 4.0,
+        "relevance": 6.75,
+        "final": 8.42
+      },
+      "reasons": [
+        "installs:42",
+        "stars:2",
+        "security:0.55",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796158208871"
     },
     {
       "id": "yjkj-security-plus",
@@ -363,7 +432,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 375
+        "downloads": 376
       },
       "scores": {
         "popularity": 5.0,
@@ -376,8 +445,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1795988202890"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796182788061"
     },
     {
       "id": "pentest-findings-report",
@@ -410,42 +479,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:27",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1796019398024"
-    },
-    {
-      "id": "agentvulnly-vulnerability-scanner",
-      "name": "Agentvulnly Vulnerability Scanner",
-      "display_name": "Agentvulnly Vulnerability Scanner",
-      "description": "Scan AI agents for security vulnerabilities including token theft, prompt injection, command injection, tool poisoning, and rug pull attacks. Use when auditi...",
-      "description_cn": "扫描AI代理安全漏洞，包括令牌窃取、提示词注入、命令注入、工具投毒和拉地毯攻击。",
-      "source": "skillhub",
-      "repo_url": "",
-      "homepage": "https://api.skillhub.cn/clawhub_krishnakumarmahadevan-cmd/agentvulnly-vulnerability-scanner",
-      "install": "npx skills add agentvulnly-vulnerability-scanner -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [],
-      "stats": {
-        "stars": 0,
-        "installs": 30,
-        "downloads": 1550
-      },
-      "scores": {
-        "popularity": 5.0,
-        "freshness": 4.0,
-        "relevance": 7.5,
-        "final": 8.07
-      },
-      "reasons": [
-        "installs:30",
-        "security:0.70",
-        "source:skillhub"
-      ],
-      "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796065631988"
     },
     {
       "id": "snyk-vulnerability-scanner",
@@ -484,76 +519,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:28",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1796026473731"
-    },
-    {
-      "id": "container-image-vulnerability-scanner",
-      "name": "Container Image Vulnerability Scanner",
-      "display_name": "Container Image Vulnerability Scanner",
-      "description": "使用 Trivy JSON 输出和 Docker Hub API v2 扫描 Docker 和 OCI 容器镜像中的漏洞，并通过 Syft SBOM 生成分析基础镜像层，使用 Alpine SecDB 和 Debian Security Tracker API 将 CVE 映射到修复版本。",
-      "description_cn": "使用 Trivy JSON 输出和 Docker Hub API v2 扫描 Docker 和 OCI 容器镜像中的漏洞，并通过 Syft SBOM 生成分析基础镜像层，使用 Alpine SecDB 和 Debian Security Tracker API 将 CVE 映射到修复版本。",
-      "source": "skillhub",
-      "repo_url": "",
-      "homepage": "https://api.skillhub.cn/user_3c6cb52e/container-image-vulnerability-scanner",
-      "install": "npx skills add container-image-vulnerability-scanner -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [],
-      "stats": {
-        "stars": 0,
-        "installs": 0,
-        "downloads": 355
-      },
-      "scores": {
-        "popularity": 5.0,
-        "freshness": 4.0,
-        "relevance": 7.5,
-        "final": 8.07
-      },
-      "reasons": [
-        "security:0.70",
-        "source:skillhub"
-      ],
-      "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796097844346"
-    },
-    {
-      "id": "agent-bom-vulnerability-intel",
-      "name": "agent-bom vulnerability intel",
-      "display_name": "agent-bom vulnerability intel",
-      "description": "Use agent-bom to check package, SBOM, inventory, and agent dependency exposure against OSV, GitHub Security Advisories, NVD, EPSS, and CISA KEV with explicit...",
-      "description_cn": "使用 agent-bom 检查包、SBOM、库存和代理依赖的暴露，针对OSV、GitHub 安全公告、NVD、EPSS 和 CISA KEV，明确...",
-      "source": "skillhub",
-      "repo_url": "",
-      "homepage": "https://api.skillhub.cn/clawhub_msaad00/agent-bom-vulnerability-intel",
-      "install": "npx skills add agent-bom-vulnerability-intel -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [],
-      "stats": {
-        "stars": 2,
-        "installs": 42,
-        "downloads": 3254
-      },
-      "scores": {
-        "popularity": 6.5,
-        "freshness": 2.0,
-        "relevance": 6.75,
-        "final": 8.02
-      },
-      "reasons": [
-        "installs:42",
-        "stars:2",
-        "security:0.55",
-        "source:skillhub"
-      ],
-      "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796071491753"
     },
     {
       "id": "apache/magpie",
@@ -579,7 +546,7 @@
         "vulnerability-management"
       ],
       "stats": {
-        "stars": 161,
+        "stars": 162,
         "installs": 0,
         "downloads": 0
       },
@@ -590,13 +557,13 @@
         "final": 8.02
       },
       "reasons": [
-        "stars:161",
+        "stars:162",
         "security:0.55",
         "source:github"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-11-30T17:13:05Z"
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-12-02T08:50:43Z"
     },
     {
       "id": "ctf-malware",
@@ -615,7 +582,7 @@
       "stats": {
         "stars": 1,
         "installs": 17,
-        "downloads": 3975
+        "downloads": 4028
       },
       "scores": {
         "popularity": 6.5,
@@ -630,8 +597,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796102918486"
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796210298844"
     },
     {
       "id": "ctf-pwn",
@@ -650,7 +617,7 @@
       "stats": {
         "stars": 1,
         "installs": 24,
-        "downloads": 4036
+        "downloads": 4109
       },
       "scores": {
         "popularity": 6.5,
@@ -665,8 +632,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796102919359"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796213390079"
     },
     {
       "id": "osv-ui",
@@ -699,47 +666,36 @@
         "source:skillhub"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:27",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1796012192152"
     },
     {
-      "id": "Kin9Zeus/senior-engineer-skills",
-      "name": "senior-engineers",
-      "display_name": "senior-engineers",
-      "description": "Turn Claude Code into a senior engineering organization — 26 skills: guided project phases, audits, secure builds, incident response, PHP/cloud/AI security, authorised pentesting, UX/UI, frontend, backend, git and SEO/GEO.",
-      "description_cn": "将 Claude Code 打造成高级工程组织 — 26 项技能：指导项目阶段、审计、安全构建、事件响应、PHP/云/AI 安全、授权渗透测试、UX/UI、前端、后端、git 和 SEO/GEO。",
+      "id": "Emresel/taintwise",
+      "name": "taintwise",
+      "display_name": "taintwise",
+      "description": "Open-source SAST for coding agents: deterministic pre-scan + scout/hunter/skeptic LLM audit, Markdown & SARIF reports, guided fixes.",
+      "description_cn": "用于编码代理的开源 SAST：确定性预扫描 + 侦察/猎人/怀疑论 LLM 审核、Markdown 和 SARIF 报告、引导修复。",
       "source": "github",
-      "repo_url": "https://github.com/Kin9Zeus/senior-engineer-skills",
-      "homepage": "https://github.com/Kin9Zeus/senior-engineer-skills",
-      "install": "npx skills add Kin9Zeus/senior-engineer-skills -g -y",
+      "repo_url": "https://github.com/Emresel/taintwise",
+      "homepage": "https://github.com/Emresel/taintwise",
+      "install": "npx skills add Emresel/taintwise -g -y",
       "category": [
-        "security",
-        "design"
+        "security"
       ],
       "tags": [
-        "accessibility",
         "agent-skills",
-        "ai-security",
+        "appsec",
         "claude-code",
-        "claude-skills",
-        "cloud-security",
-        "code-review",
-        "devops",
-        "ethical-hacking",
-        "gdpr",
-        "geo",
-        "incident-response",
-        "pentest",
-        "php-security",
-        "project-planning",
-        "secrets-rotation",
-        "security-audit",
-        "seo",
-        "ux-design",
-        "wcag"
+        "claude-code-plugin",
+        "llm-security",
+        "sarif",
+        "sast",
+        "security",
+        "static-analysis",
+        "vulnerability-scanner"
       ],
       "stats": {
-        "stars": 3,
+        "stars": 2,
         "installs": 0,
         "downloads": 0
       },
@@ -750,13 +706,116 @@
         "final": 7.66
       },
       "reasons": [
-        "stars:3",
+        "stars:2",
         "security:0.70",
         "source:github"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "2026-11-30T20:15:32Z"
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-12-02T11:19:55Z"
+    },
+    {
+      "id": "ai-security-audit",
+      "name": "Ai Security Audit",
+      "display_name": "Ai Security Audit",
+      "description": "Perform a security audit on exposed AI service endpoints using OpenClaw threat intelligence. Trigger when the user says \"security audit\", \"audit my AI servic...",
+      "description_cn": "使用OpenClaw威胁情报对暴露的AI服务端口进行安全审计，在用户说出“security audit”“audit my AI service”等触发词时启动。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_leek-w/ai-security-audit",
+      "install": "npx skills add ai-security-audit -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 0,
+        "installs": 29,
+        "downloads": 1133
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 6.75,
+        "final": 7.61
+      },
+      "reasons": [
+        "installs:29",
+        "security:0.55",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796030824980"
+    },
+    {
+      "id": "guomeiqing-security-audit",
+      "name": "OpenClaw Security Audit",
+      "display_name": "OpenClaw Security Audit",
+      "description": "Scan your OpenClaw configuration for security risks and harden it with guided fixes. Supports three hardening levels. Use when asked to \"security check\", \"安全...",
+      "description_cn": "扫描 OpenClaw 配置以检测安全风险，提供引导式修复，支持三种加固级别。适用于 \"security check\"、\"安全检查\" 等请求。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_shanggqm/guomeiqing-security-audit",
+      "install": "npx skills add guomeiqing-security-audit -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 1,
+        "installs": 16,
+        "downloads": 1087
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 6.75,
+        "final": 7.61
+      },
+      "reasons": [
+        "installs:16",
+        "stars:1",
+        "security:0.55",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796184323942"
+    },
+    {
+      "id": "neckr0ik-security-fixer",
+      "name": "Neckr0ik Security Fixer",
+      "display_name": "Neckr0ik Security Fixer",
+      "description": "Auto-fix security vulnerabilities in OpenClaw skills. Works with neckr0ik-security-scanner to automatically remediate hardcoded secrets, shell injection risk...",
+      "description_cn": "自动修复 OpenClaw 技能中的安全漏洞；与 neckr0ik‑security‑scanner 配合，自动消除硬编码密钥和shell 注入等风险。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_neckr0ik/neckr0ik-security-fixer",
+      "install": "npx skills add neckr0ik-security-fixer -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 0,
+        "installs": 20,
+        "downloads": 885
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 6.75,
+        "final": 7.61
+      },
+      "reasons": [
+        "installs:20",
+        "security:0.55",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796141319911"
     },
     {
       "id": "pentest-api-attacker",
@@ -775,7 +834,7 @@
       "stats": {
         "stars": 2,
         "installs": 78,
-        "downloads": 2980
+        "downloads": 2984
       },
       "scores": {
         "popularity": 5.0,
@@ -790,8 +849,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796056892539"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796143628395"
     },
     {
       "id": "pentest-checklist",
@@ -813,7 +872,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 558
+        "downloads": 561
       },
       "scores": {
         "popularity": 5.0,
@@ -826,8 +885,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796094018512"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796180395393"
     },
     {
       "id": "cve-alerts",
@@ -846,7 +905,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 618
+        "downloads": 619
       },
       "scores": {
         "popularity": 5.0,
@@ -859,8 +918,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796031285927"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796105397417"
     },
     {
       "id": "open-cve-scanner-repo",
@@ -879,7 +938,7 @@
       "stats": {
         "stars": 0,
         "installs": 21,
-        "downloads": 1148
+        "downloads": 1150
       },
       "scores": {
         "popularity": 5.0,
@@ -893,8 +952,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796099499286"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796184248968"
     },
     {
       "id": "kernel-cve-tracker",
@@ -913,7 +972,7 @@
       "stats": {
         "stars": 0,
         "installs": 9,
-        "downloads": 634
+        "downloads": 636
       },
       "scores": {
         "popularity": 5.0,
@@ -927,8 +986,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796096189599"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796189207945"
     },
     {
       "id": "ip-threat-intel-cve-security",
@@ -947,7 +1006,7 @@
       "stats": {
         "stars": 0,
         "installs": 1,
-        "downloads": 462
+        "downloads": 463
       },
       "scores": {
         "popularity": 5.0,
@@ -961,8 +1020,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796026443308"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796160594033"
     },
     {
       "id": "vulnerability-prioritizer",
@@ -981,7 +1040,7 @@
       "stats": {
         "stars": 1,
         "installs": 19,
-        "downloads": 892
+        "downloads": 893
       },
       "scores": {
         "popularity": 5.0,
@@ -996,8 +1055,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796024796045"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796116112008"
     },
     {
       "id": "vulnerability-scanner-zh",
@@ -1019,7 +1078,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 766
+        "downloads": 768
       },
       "scores": {
         "popularity": 5.0,
@@ -1032,8 +1091,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796085289650"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796169920844"
     },
     {
       "id": "ai-vulnerability-tracker",
@@ -1066,8 +1125,46 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1796057028916"
+    },
+    {
+      "id": "threat-actor-osint",
+      "name": "Threat Actor OSINT Profiling",
+      "display_name": "Threat Actor OSINT Profiling",
+      "description": "Build comprehensive threat actor profiles using open-source intelligence (OSINT) techniques to document adversary motivations, capabilities, infrastructure,...",
+      "description_cn": "使用开源情报(OSINT)技术构建全面的威胁行为者画像，记录敌方动机、能力、基础设施等关键信息。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/clawhub_ling-qian/threat-actor-osint",
+      "install": "npx skills add threat-actor-osint -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "osint",
+        "security",
+        "threat-actor"
+      ],
+      "stats": {
+        "stars": 0,
+        "installs": 11,
+        "downloads": 790
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 6.75,
+        "final": 7.61
+      },
+      "reasons": [
+        "installs:11",
+        "security:0.55",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796038731324"
     },
     {
       "id": "malware-analyst",
@@ -1086,7 +1183,7 @@
       "stats": {
         "stars": 0,
         "installs": 31,
-        "downloads": 1755
+        "downloads": 1759
       },
       "scores": {
         "popularity": 5.0,
@@ -1100,8 +1197,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796094407430"
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796149935972"
     },
     {
       "id": "toolweb-malware-defense-roadmap",
@@ -1134,7 +1231,7 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
+      "discovered_at": "2026-12-02 13:09:16",
       "updated_at": "1796030677768"
     },
     {
@@ -1160,7 +1257,7 @@
       "stats": {
         "stars": 0,
         "installs": 21,
-        "downloads": 1281
+        "downloads": 1283
       },
       "scores": {
         "popularity": 5.0,
@@ -1174,8 +1271,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796099090708"
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796183841514"
     },
     {
       "id": "alibabacloud-sas-malware-detection",
@@ -1194,7 +1291,7 @@
       "stats": {
         "stars": 0,
         "installs": 5,
-        "downloads": 488
+        "downloads": 489
       },
       "scores": {
         "popularity": 5.0,
@@ -1208,8 +1305,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1795876720516"
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796153998845"
     },
     {
       "id": "rmyndharis-antigravity-skills-memory-forensics",
@@ -1228,7 +1325,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 453
+        "downloads": 456
       },
       "scores": {
         "popularity": 5.0,
@@ -1241,8 +1338,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "1796087491224"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796171629009"
     },
     {
       "id": "netresearch/security-audit-skill",
@@ -1263,7 +1360,7 @@
         "open-standard"
       ],
       "stats": {
-        "stars": 56,
+        "stars": 58,
         "installs": 0,
         "downloads": 0
       },
@@ -1274,44 +1371,49 @@
         "final": 7.56
       },
       "reasons": [
-        "stars:56",
+        "stars:58",
         "security:0.40",
         "source:github"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:36",
-      "updated_at": "2026-12-01T03:08:36Z"
+      "discovered_at": "2026-12-02 13:09:25",
+      "updated_at": "2026-12-02T01:52:29Z"
     },
     {
-      "id": "AlexZio00/sovereign-skills",
-      "name": "sovereigns",
-      "display_name": "sovereigns",
-      "description": "22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality audits (eval-leakage, doc-drift, single-source-of-truth, skill routing). Works with Claude Code, Codex, and Cursor.",
-      "description_cn": "AI 编码代理的 22 项生产级技能 — 设置、范围、纪律、代码审查、安全、会话管理、治理、操作和质量审计（评估泄漏、文档漂移、单一事实来源、技能路由）。适用于 Claude Code、Codex 和 Cursor。",
+      "id": "oci-landing-zones/oci-landing-zone-operating-entities",
+      "name": "oci-landing-zone-operating-entities",
+      "display_name": "oci-landing-zone-operating-entities",
+      "description": "The OCI Operating Entities Landing Zone is a set of open and secure OCI landing zone blueprints to simplify the onboarding and running of organizations, business units, and subsidiaries into OCI - by customers, partners, or ISVs. Use it to create your own OCI Landing Zone.",
+      "description_cn": "OCI 运营实体登陆区是一组开放且安全的 OCI 登陆区蓝图，旨在简化客户、合作伙伴或 ISV 组织、业务部门和子公司加入和运行 OCI 的过程。用它来创建您自己的 OCI 着陆区。",
       "source": "github",
-      "repo_url": "https://github.com/AlexZio00/sovereign-skills",
-      "homepage": "https://github.com/AlexZio00/sovereign-skills",
-      "install": "npx skills add AlexZio00/sovereign-skills -g -y",
+      "repo_url": "https://github.com/oci-landing-zones/oci-landing-zone-operating-entities",
+      "homepage": "https://github.com/oci-landing-zones/oci-landing-zone-operating-entities",
+      "install": "npx skills add oci-landing-zones/oci-landing-zone-operating-entities -g -y",
       "category": [
         "security"
       ],
       "tags": [
-        "agentic-workflows",
-        "ai-agents",
-        "audit",
-        "claude-code",
-        "code-review",
-        "codex",
-        "cursor",
-        "developer-tools",
-        "llm-agents",
-        "single-source-of-truth",
-        "skill-routing",
-        "skills",
-        "verification"
+        "agent-skills",
+        "ai",
+        "cloud-operations",
+        "config-as-code",
+        "declarative",
+        "design",
+        "gitops",
+        "iac",
+        "iam",
+        "isv",
+        "landing-zones",
+        "network",
+        "oci",
+        "onboard",
+        "oracle",
+        "oracle-cloud-infrastructure",
+        "security",
+        "terraform"
       ],
       "stats": {
-        "stars": 160,
+        "stars": 68,
         "installs": 0,
         "downloads": 0
       },
@@ -1322,13 +1424,117 @@
         "final": 7.56
       },
       "reasons": [
-        "stars:160",
+        "stars:68",
         "security:0.40",
         "source:github"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:36",
-      "updated_at": "2026-11-30T21:58:19Z"
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-11-13T10:27:12Z"
+    },
+    {
+      "id": "Consensys/repo-security-review",
+      "name": "repo-security-review",
+      "display_name": "repo-security-review",
+      "description": "A Claude Skill to perform security code review for repositories (code and Skill)",
+      "description_cn": "用于对存储库执行安全代码审查的克劳德技能（代码和技能）",
+      "source": "github",
+      "repo_url": "https://github.com/Consensys/repo-security-review",
+      "homepage": "https://github.com/Consensys/repo-security-review",
+      "install": "npx skills add Consensys/repo-security-review -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 38,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 6.0,
+        "relevance": 6.0,
+        "final": 7.56
+      },
+      "reasons": [
+        "stars:38",
+        "security:0.40",
+        "source:github"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-02 13:09:25",
+      "updated_at": "2026-12-01T02:29:26Z"
+    },
+    {
+      "id": "security-best-practices-return054",
+      "name": "Security Best Practices",
+      "display_name": "Security Best Practices",
+      "description": "按语言与框架执行安全最佳实践审查——覆盖 Python（Django/FastAPI/Flask）、JavaScript/TypeScript（Express/React/Vue/Next.js/jQuery）与 Go 的安全编码规范与审计规则。触发词：安全审查、安全最佳实践、漏洞扫描、secure by default。基于开源 security-best-practices（Apache 2.0）再分发。",
+      "description_cn": "按语言与框架执行安全最佳实践审查——覆盖 Python（Django/FastAPI/Flask）、JavaScript/TypeScript（Express/React/Vue/Next.js/jQuery）与 Go 的安全编码规范与审计规则。触发词：安全审查、安全最佳实践、漏洞扫描、secure by default。基于开源 security-best-practices（Apache 2.0）再分发。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/user_ae5d6d35/security-best-practices-return054",
+      "install": "npx skills add security-best-practices-return054 -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 0,
+        "installs": 0,
+        "downloads": 177
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 4.0,
+        "relevance": 7.5,
+        "final": 7.26
+      },
+      "reasons": [
+        "security:0.70",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.7,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796174406226"
+    },
+    {
+      "id": "opc-osint-cve-vuln",
+      "name": "CVE/漏洞情报",
+      "display_name": "CVE/漏洞情报",
+      "description": "检索 CVE、漏洞详情与可利用性",
+      "description_cn": "检索 CVE、漏洞详情与可利用性。聚合多源公开情报，输出结构化侦察报告；可挂载付费 API 密钥做增值层。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/user_2e9622e8/opc-osint-cve-vuln",
+      "install": "npx skills add opc-osint-cve-vuln -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "osint",
+        "公开情报",
+        "安全运营"
+      ],
+      "stats": {
+        "stars": 0,
+        "installs": 0,
+        "downloads": 45
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 4.0,
+        "relevance": 7.5,
+        "final": 7.26
+      },
+      "reasons": [
+        "security:0.70",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.7,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796153101561"
     },
     {
       "id": "superagent-ai-skills-vulnerability-triage",
@@ -1360,44 +1566,73 @@
         "source:skillhub"
       ],
       "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:28",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1795984313254"
     },
     {
-      "id": "shahvatsalofficial/vigilsutra",
-      "name": "vigilsutra",
-      "display_name": "vigilsutra",
-      "description": "Open-source, offline-first security and privacy auditor CLI and AI agent skills. Finds secrets, CI/CD, Docker, Kubernetes, Terraform, code and AI-agent risks; SARIF/JSON/Markdown reports. No API key, no telemetry.",
-      "description_cn": "开源、离线优先的安全和隐私审核员 CLI 和 AI 代理技能。查找秘密、CI/CD、Docker、Kubernetes、Terraform、代码和 AI 代理风险； SARIF/JSON/Markdown 报告。没有 API 密钥，没有遥测。",
+      "id": "jasonmello/llm-app-security",
+      "name": "llm-app-security",
+      "display_name": "llm-app-security",
+      "description": "J.A.S.O.N. — LLM App Security (Just Audit, Secure, Observe, Notify): defensive security for apps built with LLMs. Pre-deploy attacker check, a deploy gate that blocks on critical findings, audits, honeytokens, prompt-injection defense, PR gates.",
+      "description_cn": "杰森— LLM 应用程序安全（Just Audit、Secure、Observe、Notify）：使用 LLM 构建的应用程序的防御安全。预部署攻击者检查，阻止关键发现、审计、蜜币、即时注入防御、PR 门的部署门。",
       "source": "github",
-      "repo_url": "https://github.com/shahvatsalofficial/vigilsutra",
-      "homepage": "https://github.com/shahvatsalofficial/vigilsutra",
-      "install": "npx skills add shahvatsalofficial/vigilsutra -g -y",
+      "repo_url": "https://github.com/jasonmello/llm-app-security",
+      "homepage": "https://github.com/jasonmello/llm-app-security",
+      "install": "npx skills add jasonmello/llm-app-security -g -y",
       "category": [
-        "security",
-        "devops"
+        "security"
       ],
       "tags": [
         "agent-skills",
-        "ai-agents",
         "appsec",
         "claude-code",
-        "cli",
-        "devsecops",
-        "docker-security",
-        "github-actions-security",
-        "kubernetes-security",
+        "firebase",
+        "honeytokens",
         "llm-security",
-        "mcp",
-        "privacy",
-        "sarif",
-        "sast",
-        "secret-scanning",
+        "prompt-injection",
         "security",
+        "supabase",
+        "vibe-coding"
+      ],
+      "stats": {
+        "stars": 3,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 6.0,
+        "relevance": 6.75,
+        "final": 7.21
+      },
+      "reasons": [
+        "stars:3",
+        "security:0.55",
+        "source:github"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-11-18T22:19:56Z"
+    },
+    {
+      "id": "mwstech/wp-security-audit-skill",
+      "name": "wp-security-audit",
+      "display_name": "wp-security-audit",
+      "description": "Free Claude AI skill that audits WordPress sites for plugin CVEs, malware, and misconfigurations. By Macronimous.",
+      "description_cn": "免费的 Claude AI 技能，可审核 WordPress 网站是否存在插件 CVE、恶意软件和错误配置。作者：马克罗尼莫斯。",
+      "source": "github",
+      "repo_url": "https://github.com/mwstech/wp-security-audit-skill",
+      "homepage": "https://github.com/mwstech/wp-security-audit-skill",
+      "install": "npx skills add mwstech/wp-security-audit-skill -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "claude-code",
+        "claude-skill",
         "security-audit",
-        "security-scanner",
-        "terraform",
-        "typescript"
+        "wordpress-security",
+        "wp-cli"
       ],
       "stats": {
         "stars": 4,
@@ -1416,63 +1651,8 @@
         "source:github"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-11-16T11:24:13Z"
-    },
-    {
-      "id": "pezhik/skilltotal",
-      "name": "skilltotal",
-      "display_name": "skilltotal",
-      "description": "Static security scanner for npm/PyPI packages, MCP servers, agent skills, VS Code extensions and repos. Runs locally, never runs the code, no LLM. CLI, Claude Code plugin, Action.",
-      "description_cn": "适用于 npm/PyPI 包、MCP 服务器、代理技能、VS Code 扩展和存储库的静态安全扫描器。在本地运行，从不运行代码，没有法学硕士。 CLI、克劳德代码插件、操作。",
-      "source": "github",
-      "repo_url": "https://github.com/pezhik/skilltotal",
-      "homepage": "https://github.com/pezhik/skilltotal",
-      "install": "npx skills add pezhik/skilltotal -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-security",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugin",
-        "github-actions",
-        "llm-security",
-        "malicious-packages",
-        "malware-detection",
-        "mcp",
-        "mcp-security",
-        "model-context-protocol",
-        "prompt-injection",
-        "sast",
-        "security-scanner",
-        "security-tools",
-        "static-analysis",
-        "supply-chain-security",
-        "typosquatting"
-      ],
-      "stats": {
-        "stars": 16,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 3.5,
-        "freshness": 6.0,
-        "relevance": 6.75,
-        "final": 7.21
-      },
-      "reasons": [
-        "stars:16",
-        "security:0.55",
-        "source:github"
-      ],
-      "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:36",
-      "updated_at": "2026-11-25T22:40:15Z"
+      "discovered_at": "2026-12-02 13:09:25",
+      "updated_at": "2026-12-02T13:05:42Z"
     },
     {
       "id": "security-hardener",
@@ -1491,7 +1671,7 @@
       "stats": {
         "stars": 0,
         "installs": 15,
-        "downloads": 1112
+        "downloads": 1114
       },
       "scores": {
         "popularity": 5.0,
@@ -1505,8 +1685,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796099617038"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796184284343"
     },
     {
       "id": "agent-runtime-security",
@@ -1531,7 +1711,7 @@
       "stats": {
         "stars": 0,
         "installs": 50,
-        "downloads": 2406
+        "downloads": 2413
       },
       "scores": {
         "popularity": 5.0,
@@ -1545,8 +1725,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796098308137"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796182936196"
     },
     {
       "id": "ralph-security",
@@ -1565,7 +1745,7 @@
       "stats": {
         "stars": 0,
         "installs": 40,
-        "downloads": 1822
+        "downloads": 1826
       },
       "scores": {
         "popularity": 5.0,
@@ -1579,48 +1759,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796093315812"
-    },
-    {
-      "id": "s3-security-audit",
-      "name": "S³ Security Audit",
-      "display_name": "S³ Security Audit",
-      "description": "Run security audits on codebases using static analysis, dependency scanning, and manual code review patterns. Covers OWASP Top 10, secrets detection, depende...",
-      "description_cn": "使用静态分析、依赖关系扫描和手动代码审查模式对代码库运行安全审核。涵盖 OWASP Top 10、秘密检测、依赖...",
-      "source": "skillhub",
-      "repo_url": "",
-      "homepage": "https://api.skillhub.cn/clawhub_solomonneas/s3-security-audit",
-      "install": "npx skills add s3-security-audit -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "audit",
-        "code-review",
-        "owasp",
-        "security",
-        "vulnerabilities"
-      ],
-      "stats": {
-        "stars": 0,
-        "installs": 22,
-        "downloads": 1304
-      },
-      "scores": {
-        "popularity": 5.0,
-        "freshness": 4.0,
-        "relevance": 6.0,
-        "final": 7.16
-      },
-      "reasons": [
-        "installs:22",
-        "security:0.40",
-        "source:skillhub"
-      ],
-      "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796099013252"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796143415791"
     },
     {
       "id": "cve-scanner",
@@ -1653,7 +1793,7 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:27",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1796030681865"
     },
     {
@@ -1673,7 +1813,7 @@
       "stats": {
         "stars": 0,
         "installs": 4,
-        "downloads": 616
+        "downloads": 619
       },
       "scores": {
         "popularity": 5.0,
@@ -1687,8 +1827,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1795936427800"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796187813373"
     },
     {
       "id": "expanso-cve-scan",
@@ -1707,7 +1847,7 @@
       "stats": {
         "stars": 0,
         "installs": 57,
-        "downloads": 2627
+        "downloads": 2634
       },
       "scores": {
         "popularity": 5.0,
@@ -1721,8 +1861,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796098117494"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796182901789"
     },
     {
       "id": "yjkj-uos-cve-checker",
@@ -1741,7 +1881,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 694
+        "downloads": 695
       },
       "scores": {
         "popularity": 5.0,
@@ -1754,8 +1894,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796085608307"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796150499816"
     },
     {
       "id": "web-vulnerability-assessment",
@@ -1774,7 +1914,7 @@
       "stats": {
         "stars": 0,
         "installs": 45,
-        "downloads": 2194
+        "downloads": 2201
       },
       "scores": {
         "popularity": 5.0,
@@ -1788,8 +1928,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796088254722"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796174632199"
     },
     {
       "id": "dependency-vulnerability-scanner-agent",
@@ -1808,7 +1948,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 340
+        "downloads": 341
       },
       "scores": {
         "popularity": 5.0,
@@ -1821,8 +1961,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796097846097"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796195543643"
     },
     {
       "id": "php-exploit-chain-audit-v10",
@@ -1841,7 +1981,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 1162
+        "downloads": 1229
       },
       "scores": {
         "popularity": 5.0,
@@ -1854,8 +1994,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796101297056"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796216713857"
     },
     {
       "id": "php-exploit-chain-audit-v1-1",
@@ -1874,7 +2014,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 1026
+        "downloads": 1090
       },
       "scores": {
         "popularity": 5.0,
@@ -1887,8 +2027,42 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796101325174"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796216715835"
+    },
+    {
+      "id": "ctf-pwn-challenge-master",
+      "name": "CTF Pwn 方向出题大师",
+      "display_name": "CTF Pwn 方向出题大师",
+      "description": "CTF 二进制漏洞利用出题大师——八阶段门禁式流程，内置栈溢出/ROP/格式化字符串/整数/堆利用/FSOP/seccomp 等知识库，并用独立黑盒自测与可运行 exploit 打洞双重验证题目可解、不靠猜。",
+      "description_cn": "CTF Pwn（二进制漏洞利用）方向出题大师。当用户需要设计、规划并制作一道 CTF Pwn 题目（含漏洞设计、利用拓扑、控制流劫持/内存读写原语、脆弱服务部署、题面与 writeup）时使用本技能。它以「需求采集 → 利用拓扑与预期解设计 → 方案规划 → 二次确认 → 内容制作与题解 → 解题验证（独立代理黑盒自测）→ PoC 编写与打洞验证 → 成果审阅」八阶段推进，每个阶段完成后都会等待用户反馈确认后再进入下一阶段；「解题验证」会派发一个只拿公开材料（二进制+配套 libc+题干）的独立利用代理，验证题目可解且利用链路不存在凭空出现的步骤或常量（即不靠作者内幕、不靠猜也能从题目完整做出），「PoC 编写与打洞验证」再把它落成可运行的最小完整 exploit 脚本并真正跑通证明「打洞」成功（无硬编码答案、基址可溯源）。触发词：出 CTF pwn 题、Pwn 方向出题、设计二进制漏洞利用题、CTF pwn challenge、帮我出一道栈溢出/堆利用/格式化字符串/沙箱 orw 题。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/user_c874bd48/ctf-pwn-challenge-master",
+      "install": "npx skills add ctf-pwn-challenge-master -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 1,
+        "installs": 0,
+        "downloads": 1105
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 6.0,
+        "final": 7.16
+      },
+      "reasons": [
+        "stars:1",
+        "security:0.40",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796209368066"
     },
     {
       "id": "session-logs-forensics",
@@ -1915,7 +2089,7 @@
       "stats": {
         "stars": 0,
         "installs": 17,
-        "downloads": 1440
+        "downloads": 1446
       },
       "scores": {
         "popularity": 5.0,
@@ -1929,8 +2103,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "1796098920228"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796183704844"
     },
     {
       "id": "s3-memory-forensics",
@@ -1954,7 +2128,7 @@
       "stats": {
         "stars": 0,
         "installs": 19,
-        "downloads": 1245
+        "downloads": 1248
       },
       "scores": {
         "popularity": 5.0,
@@ -1968,8 +2142,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "1796103518728"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796183898111"
     },
     {
       "id": "linux-forensics-automation",
@@ -1988,7 +2162,7 @@
       "stats": {
         "stars": 1,
         "installs": 16,
-        "downloads": 986
+        "downloads": 987
       },
       "scores": {
         "popularity": 5.0,
@@ -2003,8 +2177,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "1796103502299"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796104915718"
     },
     {
       "id": "llm-provider-forensics",
@@ -2028,7 +2202,7 @@
       "stats": {
         "stars": 0,
         "installs": 20,
-        "downloads": 957
+        "downloads": 960
       },
       "scores": {
         "popularity": 5.0,
@@ -2042,19 +2216,107 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "1796051038417"
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796172104333"
     },
     {
-      "id": "security-best-practices",
-      "name": "Security Best Practices",
-      "display_name": "Security Best Practices",
-      "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
-      "description_cn": "执行特定于语言和框架的安全最佳实践审查并提出改进建议。仅当用户明确请求安全最佳实践指南、安全审查/报告或默认安全编码帮助时触发。仅针对支持的语言（python、javascript/typescript、go）触发。不触发一般代码审查、调试或非安全任务。",
+      "id": "clickhouse-github-forensics",
+      "name": "ClickHouse GitHub Forensics",
+      "display_name": "ClickHouse GitHub Forensics",
+      "description": "Query GitHub event data via ClickHouse for supply chain investigations, actor profiling, and anomaly detection. Use when investigating GitHub-based attacks,...",
+      "description_cn": "通过ClickHouse查询GitHub事件数据，用于供应链调查、行为者画像和异常检测。适用于调查基于GitHub的攻击，...",
       "source": "skillhub",
       "repo_url": "",
-      "homepage": "https://api.skillhub.cn/user_d4c0944b/security-best-practices",
-      "install": "npx skills add security-best-practices -g -y",
+      "homepage": "https://api.skillhub.cn/clawhub_1an0rmus/clickhouse-github-forensics",
+      "install": "npx skills add clickhouse-github-forensics -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "forensics",
+        "github",
+        "security",
+        "supply-chain"
+      ],
+      "stats": {
+        "stars": 0,
+        "installs": 19,
+        "downloads": 899
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 4.0,
+        "relevance": 6.0,
+        "final": 7.16
+      },
+      "reasons": [
+        "installs:19",
+        "security:0.40",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796014140445"
+    },
+    {
+      "id": "MuzamilAdigun/Secure-development-skills-for-Claude",
+      "name": "Secure-developments-for-Claude",
+      "display_name": "Secure-developments-for-Claude",
+      "description": "Claude Code skill and plugin that makes Claude threat-model before writing code and apply 64 secure-coding rules mapped to OWASP Top 10, OWASP API Top 10, ASVS, MASVS, CWE Top 25 and NIST SSDF.",
+      "description_cn": "Claude 代码技能和插件，可在编写代码之前创建 Claude 威胁模型，并应用映射到 OWASP Top 10、OWASP API Top 10、ASVS、MASVS、CWE Top 25 和 NIST SSDF 的 64 条安全编码规则。",
+      "source": "github",
+      "repo_url": "https://github.com/MuzamilAdigun/Secure-development-skills-for-Claude",
+      "homepage": "https://github.com/MuzamilAdigun/Secure-development-skills-for-Claude",
+      "install": "npx skills add MuzamilAdigun/Secure-development-skills-for-Claude -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "appsec",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "claude-skill",
+        "claude-skills",
+        "devsecops",
+        "devsecops-best-practices",
+        "owasp",
+        "secure-by-design",
+        "secure-coding",
+        "security",
+        "threat-modeling"
+      ],
+      "stats": {
+        "stars": 1,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 2.0,
+        "freshness": 6.0,
+        "relevance": 7.5,
+        "final": 6.85
+      },
+      "reasons": [
+        "stars:1",
+        "security:0.70",
+        "source:github"
+      ],
+      "security_relevant": 0.7,
+      "discovered_at": "2026-12-02 13:09:18",
+      "updated_at": "2026-12-02T12:14:33Z"
+    },
+    {
+      "id": "pentest-skills-main-v1-1",
+      "name": "pentest-skills-main v1.1",
+      "display_name": "pentest-skills-main v1.1",
+      "description": "Autonomous penetration testing framework. Claude acts as offensive security expert with independent decision-making. Provides methodology and principles, not command scripts. ALL commands must execute in kali-pentest container via 'docker exec kali-pentest <tool>'.",
+      "description_cn": "自主渗透测试框架。克劳德担任具有独立决策能力的进攻性安全专家。提供方法和原则，而不是命令脚本。所有命令必须通过“docker exec kali-pentest <tool>”在 kali-pentest 容器中执行。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/org-sb0eogd5/pentest-skills-main-v1-1",
+      "install": "npx skills add pentest-skills-main-v1-1 -g -y",
       "category": [
         "security"
       ],
@@ -2062,7 +2324,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 166
+        "downloads": 149
       },
       "scores": {
         "popularity": 3.5,
@@ -2075,8 +2337,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:26",
-      "updated_at": "1796058596911"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796199802422"
     },
     {
       "id": "pentest-skills-main-v10",
@@ -2108,7 +2370,7 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1795864599132"
     },
     {
@@ -2128,7 +2390,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 208
+        "downloads": 211
       },
       "scores": {
         "popularity": 3.5,
@@ -2141,44 +2403,80 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796089802355"
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796173726619"
     },
     {
-      "id": "elliottwaves-20/agent-guard",
-      "name": "agent-guard",
-      "display_name": "agent-guard",
-      "description": "Scan AI agent skills, plugins, MCP servers, and CLI tools (npm/PyPI/Go, cargo, release binaries, curl|bash installers) for malicious code before installation - one scan, every agent (Claude Code, Codex, Gemini, Hermes, OpenClaw). Powered by NVIDIA SkillSpector, Cisco mcp-scanner, Datadog GuardDog, VirusTotal + malcontent.",
-      "description_cn": "在安装前扫描 AI 代理技能、插件、MCP 服务器和 CLI 工具（npm/PyPI/Go、cargo、release 二进制文件、curl|bash 安装程序）是否存在恶意代码 - 一次扫描，每个代理（Claude Code、Codex、Gemini、Hermes、OpenClaw）。由 NVIDIA SkillSpector、Cisco mcp-scanner、Datadog GuardDog、VirusTotal + malcontent 提供支持。",
-      "source": "github",
-      "repo_url": "https://github.com/elliottwaves-20/agent-guard",
-      "homepage": "https://github.com/elliottwaves-20/agent-guard",
-      "install": "npx skills add elliottwaves-20/agent-guard -g -y",
+      "id": "memory-forensics-volatility-v1-1",
+      "name": "memory-forensics-volatility v1.1",
+      "display_name": "memory-forensics-volatility v1.1",
+      "description": "Memory forensics playbook using Volatility 2/3. Use when analyzing memory dumps for malware analysis, credential extraction, process investigation, code injection detection, and incident response timeline reconstruction.",
+      "description_cn": "使用 Volatility 2/3 的内存取证手册。在分析内存转储以进行恶意软件分析、凭据提取、进程调查、代码注入检测和事件响应时间线重建时使用。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/org-sb0eogd5/memory-forensics-volatility-v1-1",
+      "install": "npx skills add memory-forensics-volatility-v1-1 -g -y",
       "category": [
         "security"
       ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-security",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "code-scanner",
-        "llm-security",
-        "malware-detection",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "prompt-injection",
+      "tags": [],
+      "stats": {
+        "stars": 0,
+        "installs": 0,
+        "downloads": 215
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 4.0,
+        "relevance": 6.75,
+        "final": 6.8
+      },
+      "reasons": [
+        "security:0.55",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:17",
+      "updated_at": "1796173612486"
+    },
+    {
+      "id": "rschuft/ai-frontend-skill-packs",
+      "name": "ai-frontend-packs",
+      "display_name": "ai-frontend-packs",
+      "description": "Open-source agent skills for frontend engineering, covering UX principles, WCAG accessibility, visual design, color theory, and application security (OWASP/NIST). Helps Claude Code and Codex diagnose, review, implement, and validate frontend applications using established standards and best practices. Includes playbooks and evaluation cases.",
+      "description_cn": "用于前端工程的开源代理技能，涵盖 UX 原则、WCAG 可访问性、视觉设计、色彩理论和应用程序安全性 (OWASP/NIST)。帮助 Claude Code 和 Codex 使用既定标准和最佳实践来诊断、审查、实施和验证前端应用程序。包括剧本和评估案例。",
+      "source": "github",
+      "repo_url": "https://github.com/rschuft/ai-frontend-skill-packs",
+      "homepage": "https://github.com/rschuft/ai-frontend-skill-packs",
+      "install": "npx skills add rschuft/ai-frontend-skill-packs -g -y",
+      "category": [
         "security",
-        "security-tools",
-        "static-analysis",
-        "supply-chain-security",
-        "virustotal"
+        "design"
+      ],
+      "tags": [
+        "accessibility",
+        "agent-skills",
+        "ai-skills",
+        "application-security",
+        "appsec",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "color-theory",
+        "frontend",
+        "frontend-development",
+        "nist",
+        "owasp",
+        "ui-design",
+        "user-experience",
+        "ux-design",
+        "visual-design",
+        "wcag",
+        "web-accessibility",
+        "web-development"
       ],
       "stats": {
-        "stars": 5,
+        "stars": 4,
         "installs": 0,
         "downloads": 0
       },
@@ -2189,13 +2487,60 @@
         "final": 6.75
       },
       "reasons": [
+        "stars:4",
+        "security:0.40",
+        "source:github"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-02 13:09:25",
+      "updated_at": "2026-12-01T19:44:49Z"
+    },
+    {
+      "id": "eltociear/skill-audit-mcp",
+      "name": "skill-audit-mcp",
+      "display_name": "skill-audit-mcp",
+      "description": "Static security scanner for MCP servers, agent skills & plugins: 17 attack patterns / 60 regex signatures, calibrated to a 1% false-positive rate over 196 public MCP servers. In the official MCP Registry: io.github.eltociear/skill-audit-mcp. Also a pay-per-call x402 API.",
+      "description_cn": "MCP 服务器、代理技能和插件的静态安全扫描器：17 种攻击模式/60 个正则表达式签名，在 196 个公共 MCP 服务器上校准为 1% 误报率。在官方 MCP 注册表中：io.github.eltociear/skill-audit-mcp。还有按次付费的 x402 API。",
+      "source": "github",
+      "repo_url": "https://github.com/eltociear/skill-audit-mcp",
+      "homepage": "https://github.com/eltociear/skill-audit-mcp",
+      "install": "npx skills add eltociear/skill-audit-mcp -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "ai-agent-security",
+        "claude-skills",
+        "devsecops",
+        "github-action",
+        "mcp",
+        "mcp-server",
+        "prompt-injection",
+        "sarif",
+        "security",
+        "static-analysis",
+        "supply-chain-security",
+        "vulnerability-scanner"
+      ],
+      "stats": {
+        "stars": 5,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 5.0,
+        "relevance": 6.0,
+        "final": 6.55
+      },
+      "reasons": [
         "stars:5",
         "security:0.40",
         "source:github"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "2026-11-11T18:01:39Z"
+      "discovered_at": "2026-12-02 13:09:18",
+      "updated_at": "2026-10-09T17:34:45Z"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max",
@@ -2232,8 +2577,84 @@
         "source:seed"
       ],
       "security_relevant": 0.0,
-      "discovered_at": "2026-12-01 05:56:25",
+      "discovered_at": "2026-12-02 13:09:13",
       "updated_at": ""
+    },
+    {
+      "id": "01rabbit/military-sciences-skills",
+      "name": "military-sciencess",
+      "display_name": "military-sciencess",
+      "description": "Claude skills that turn the open-access Handbook of Military Sciences (Springer, 2026) into procedures for security teams",
+      "description_cn": "克劳德将开放获取的军事科学手册（Springer，2026）转变为安全团队程序的技能",
+      "source": "github",
+      "repo_url": "https://github.com/01rabbit/military-sciences-skills",
+      "homepage": "https://github.com/01rabbit/military-sciences-skills",
+      "install": "npx skills add 01rabbit/military-sciences-skills -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "claude",
+        "claude-skills",
+        "cybersecurity",
+        "incident-response",
+        "japanese",
+        "military-science",
+        "soc",
+        "threat-intelligence"
+      ],
+      "stats": {
+        "stars": 1,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 2.0,
+        "freshness": 6.0,
+        "relevance": 6.75,
+        "final": 6.4
+      },
+      "reasons": [
+        "stars:1",
+        "security:0.55",
+        "source:github"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-02 13:09:18",
+      "updated_at": "2026-12-02T02:28:31Z"
+    },
+    {
+      "id": "security-scanning-security-dependencies-v1-1",
+      "name": "security-scanning-security-dependencies v1.1",
+      "display_name": "security-scanning-security-dependencies v1.1",
+      "description": "You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain security. Scan project dependencies across multiple ecosystems to identify vulnerabilities, assess risks, and provide automated remediation strategies.",
+      "description_cn": "您是一名安全专家，专门从事依赖漏洞分析、SBOM 生成和供应链安全。扫描多个生态系统中的项目依赖关系，以识别漏洞、评估风险并提供自动修复策略。",
+      "source": "skillhub",
+      "repo_url": "",
+      "homepage": "https://api.skillhub.cn/org-sb0eogd5/security-scanning-security-dependencies-v1-1",
+      "install": "npx skills add security-scanning-security-dependencies-v1-1 -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 0,
+        "installs": 0,
+        "downloads": 239
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 4.0,
+        "relevance": 6.0,
+        "final": 6.35
+      },
+      "reasons": [
+        "security:0.40",
+        "source:skillhub"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796173293319"
     },
     {
       "id": "vulnerability-scanner-v1-1",
@@ -2252,7 +2673,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 217
+        "downloads": 219
       },
       "scores": {
         "popularity": 3.5,
@@ -2265,8 +2686,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796089500456"
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796173532652"
     },
     {
       "id": "implementing-vulnerability-remediation-sla-v1-1",
@@ -2298,7 +2719,7 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1795980099323"
     },
     {
@@ -2318,7 +2739,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 209
+        "downloads": 211
       },
       "scores": {
         "popularity": 3.5,
@@ -2331,56 +2752,8 @@
         "source:skillhub"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:28",
-      "updated_at": "1796089749887"
-    },
-    {
-      "id": "knowttl/falcon-axi",
-      "name": "falcon-axi",
-      "display_name": "falcon-axi",
-      "description": "Read CrowdStrike Falcon from the shell with compact, structured results for agents and the humans running them.",
-      "description_cn": "从 shell 中读取 CrowdStrike Falcon，为代理和运行它们的人员提供紧凑、结构化的结果。",
-      "source": "github",
-      "repo_url": "https://github.com/knowttl/falcon-axi",
-      "homepage": "https://github.com/knowttl/falcon-axi",
-      "install": "npx skills add knowttl/falcon-axi -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "cli",
-        "crowdstrike",
-        "cybersecurity",
-        "falcon",
-        "falconpy",
-        "incident-response",
-        "python",
-        "read-only",
-        "security",
-        "threat-intelligence",
-        "toon",
-        "vulnerability-management"
-      ],
-      "stats": {
-        "stars": 0,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 0.5,
-        "freshness": 6.0,
-        "relevance": 7.5,
-        "final": 6.04
-      },
-      "reasons": [
-        "security:0.70",
-        "source:github"
-      ],
-      "security_relevant": 0.7,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-11-11T22:05:39Z"
+      "discovered_at": "2026-12-02 13:09:16",
+      "updated_at": "1796173731735"
     },
     {
       "id": "morluto/rea",
@@ -2418,7 +2791,7 @@
         "typescript"
       ],
       "stats": {
-        "stars": 485097,
+        "stars": 486814,
         "installs": 0,
         "downloads": 0
       },
@@ -2429,12 +2802,99 @@
         "final": 6.0
       },
       "reasons": [
-        "stars:485097",
+        "stars:486814",
         "source:github"
       ],
       "security_relevant": 0.25,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-12-01T05:55:17Z"
+      "discovered_at": "2026-12-02 13:09:22",
+      "updated_at": "2026-12-02T13:09:08Z"
+    },
+    {
+      "id": "NVIDIA/SkillSpector",
+      "name": "SkillSpector",
+      "display_name": "SkillSpector",
+      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+      "description_cn": "AI 代理技能的安全扫描器。在安装之前检测 Claude Code、Codex 和 MCP 技能中的漏洞、恶意模式、安全风险、提示注入、数据泄露和供应链风险。",
+      "source": "github",
+      "repo_url": "https://github.com/NVIDIA/SkillSpector",
+      "homepage": "https://github.com/NVIDIA/SkillSpector",
+      "install": "npx skills add NVIDIA/SkillSpector -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-security",
+        "claude-code",
+        "mcp",
+        "prompt-injection",
+        "security-scanner",
+        "security-tools",
+        "security-workflow",
+        "supply-chain-security"
+      ],
+      "stats": {
+        "stars": 28537,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 9.5,
+        "freshness": 6.0,
+        "relevance": 5.25,
+        "final": 6.0
+      },
+      "reasons": [
+        "stars:28537",
+        "source:github"
+      ],
+      "security_relevant": 0.25,
+      "discovered_at": "2026-12-02 13:09:25",
+      "updated_at": "2026-12-02T13:03:32Z"
+    },
+    {
+      "id": "affaan-m/ECC",
+      "name": "ECC",
+      "display_name": "ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "description_cn": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
+      "source": "github",
+      "repo_url": "https://github.com/affaan-m/ECC",
+      "homepage": "https://github.com/affaan-m/ECC",
+      "install": "npx skills add affaan-m/ECC -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "stats": {
+        "stars": 314941,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 9.5,
+        "freshness": 6.0,
+        "relevance": 5.25,
+        "final": 6.0
+      },
+      "reasons": [
+        "stars:314941",
+        "source:github"
+      ],
+      "security_relevant": 0.25,
+      "discovered_at": "2026-12-02 13:09:25",
+      "updated_at": "2026-12-02T13:09:09Z"
     },
     {
       "id": "security-scan",
@@ -2466,7 +2926,7 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:26",
+      "discovered_at": "2026-12-02 13:09:15",
       "updated_at": "1795980995891"
     },
     {
@@ -2493,7 +2953,7 @@
       "stats": {
         "stars": 0,
         "installs": 0,
-        "downloads": 20
+        "downloads": 21
       },
       "scores": {
         "popularity": 2.0,
@@ -2506,362 +2966,20 @@
         "source:skillhub"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:27",
-      "updated_at": "1796002737466"
-    },
-    {
-      "id": "ArjunKheni/autonomous-software-agency",
-      "name": "autonomous-software-agency",
-      "display_name": "autonomous-software-agency",
-      "description": "Three strikes and you're fired: the AI software agency that holds every agent accountable. 749 specialists, 2,071 self-tested skills, 132 security rules, 15 AI tools, free-AI failover, live dashboard and desktop app. Ships a secure project daily. Zero keys in the repo.",
-      "description_cn": "三击，你就被解雇：人工智能软件机构让每个代理承担责任。 749 名专家、2,071 项自测技能、132 条安全规则、15 种 AI 工具、免费 AI 故障转移、实时仪表板和桌面应用程序。每天发送一个安全项目。存储库中的零键。",
-      "source": "github",
-      "repo_url": "https://github.com/ArjunKheni/autonomous-software-agency",
-      "homepage": "https://github.com/ArjunKheni/autonomous-software-agency",
-      "install": "npx skills add ArjunKheni/autonomous-software-agency -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "agent-accountability",
-        "agent-skills",
-        "ai-agents",
-        "ai-workforce",
-        "autonomous-agents",
-        "claude-code",
-        "dashboard",
-        "desktop-app",
-        "developer-tools",
-        "generative-ai",
-        "github-actions",
-        "llm",
-        "multi-agent-systems",
-        "security-automation"
-      ],
-      "stats": {
-        "stars": 1,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 2.0,
-        "freshness": 6.0,
-        "relevance": 6.0,
-        "final": 5.94
-      },
-      "reasons": [
-        "stars:1",
-        "security:0.40",
-        "source:github"
-      ],
-      "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-12-01T03:37:19Z"
-    },
-    {
-      "id": "enesozveren/security-hardening-skill",
-      "name": "security-hardening",
-      "display_name": "security-hardening",
-      "description": "Security assessment & hardening skill for Claude Code and AI coding agents — 37 controls, independent verification, sandbox-tested fixes",
-      "description_cn": "Claude Code 和 AI 编码代理的安全评估和强化技能 — 37 个控件、独立验证、沙箱测试修复",
-      "source": "github",
-      "repo_url": "https://github.com/enesozveren/security-hardening-skill",
-      "homepage": "https://github.com/enesozveren/security-hardening-skill",
-      "install": "npx skills add enesozveren/security-hardening-skill -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "ai-agents",
-        "appsec",
-        "claude-code",
-        "claude-skills",
-        "devsecops",
-        "llm-security",
-        "owasp",
-        "security",
-        "security-audit",
-        "static-analysis",
-        "supabase"
-      ],
-      "stats": {
-        "stars": 0,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 0.5,
-        "freshness": 6.0,
-        "relevance": 6.75,
-        "final": 5.59
-      },
-      "reasons": [
-        "security:0.55",
-        "source:github"
-      ],
-      "security_relevant": 0.55,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "2026-12-01T01:58:46Z"
-    },
-    {
-      "id": "zhuyansen/awesome-claude-video-skills",
-      "name": "awesome-claude-videos",
-      "display_name": "awesome-claude-videos",
-      "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
-      "description_cn": "开源技能和工具包，可让 Claude Code、Codex 和其他编码代理制作视频。按类型划分 180 个存储库，每个存储库都进行了安全分级。英文/中文。",
-      "source": "github",
-      "repo_url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-      "homepage": "https://github.com/zhuyansen/awesome-claude-video-skills",
-      "install": "npx skills add zhuyansen/awesome-claude-video-skills -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "agent-skills",
-        "awesome-list",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "hyperframes",
-        "motion-graphics",
-        "opus-5-5",
-        "remotion",
-        "video"
-      ],
-      "stats": {
-        "stars": 3138,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 8.0,
-        "freshness": 6.0,
-        "relevance": 5.25,
-        "final": 5.49
-      },
-      "reasons": [
-        "stars:3138",
-        "source:github"
-      ],
-      "security_relevant": 0.25,
-      "discovered_at": "2026-12-01 05:56:29",
-      "updated_at": "2026-12-01T05:51:15Z"
-    },
-    {
-      "id": "NVIDIA/SkillEvaluator",
-      "name": "SkillEvaluator",
-      "display_name": "SkillEvaluator",
-      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "description_cn": "用于评估 AI 代理技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评估数据集生成以及衡量技能如何影响代理行为的实时代理评估。提供可重用的 CI 模板，将每次检查带到任何存储库。",
-      "source": "github",
-      "repo_url": "https://github.com/NVIDIA/SkillEvaluator",
-      "homepage": "https://github.com/NVIDIA/SkillEvaluator",
-      "install": "npx skills add NVIDIA/SkillEvaluator -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "agent-evaluation",
-        "agent-plugins",
-        "agent-security",
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "benchmark",
-        "ci-templates",
-        "claude-code",
-        "codex",
-        "evaluate",
-        "evaluation",
-        "harness",
-        "plugin",
-        "plugin-evaluation",
-        "security-scanner",
-        "skill-eval",
-        "skill-evaluation",
-        "skill-evaluator",
-        "skills"
-      ],
-      "stats": {
-        "stars": 4716,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 8.0,
-        "freshness": 6.0,
-        "relevance": 5.25,
-        "final": 5.49
-      },
-      "reasons": [
-        "stars:4716",
-        "source:github"
-      ],
-      "security_relevant": 0.25,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-12-01T03:14:30Z"
-    },
-    {
-      "id": "gadievron/raptor",
-      "name": "raptor",
-      "display_name": "raptor",
-      "description": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.",
-      "description_cn": "Raptor 将 Claude Code 转变为通用 AI 进攻/防御安全代理。通过使用 Claude.md 并创建规则、子代理和技能，并协调安全工具的使用，我们配置代理以进行对抗性思维，并执行研究或攻击/防御操作。",
-      "source": "github",
-      "repo_url": "https://github.com/gadievron/raptor",
-      "homepage": "https://github.com/gadievron/raptor",
-      "install": "npx skills add gadievron/raptor -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [],
-      "stats": {
-        "stars": 4073,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 8.0,
-        "freshness": 6.0,
-        "relevance": 5.25,
-        "final": 5.49
-      },
-      "reasons": [
-        "stars:4073",
-        "source:github"
-      ],
-      "security_relevant": 0.25,
-      "discovered_at": "2026-12-01 05:56:36",
-      "updated_at": "2026-11-30T12:44:26Z"
-    },
-    {
-      "id": "MuchoRio/Ship-Skills",
-      "name": "Ship-Skills",
-      "display_name": "Ship-Skills",
-      "description": "Structured delivery, Stage 0 analysis, 19-point code quality gate, SemVer governance, and anti-malware skill adoption suite (/ship + 7 shortcuts) for AI coding agents.",
-      "description_cn": "结构化交付、第 0 阶段分析、19 点代码质量关卡、SemVer 治理以及适用于 AI 编码代理的反恶意软件技能采用套件（/ship + 7 个快捷方式）。",
-      "source": "github",
-      "repo_url": "https://github.com/MuchoRio/Ship-Skills",
-      "homepage": "https://github.com/MuchoRio/Ship-Skills",
-      "install": "npx skills add MuchoRio/Ship-Skills -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "security",
-        "semver"
-      ],
-      "stats": {
-        "stars": 0,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 0.5,
-        "freshness": 6.0,
-        "relevance": 6.0,
-        "final": 5.13
-      },
-      "reasons": [
-        "security:0.40",
-        "source:github"
-      ],
-      "security_relevant": 0.4,
-      "discovered_at": "2026-12-01 05:56:32",
-      "updated_at": "2026-12-01T01:42:04Z"
-    },
-    {
-      "id": "anthropics/frontend-design",
-      "name": "frontend-design",
-      "display_name": "Frontend Design",
-      "description": "Official-style frontend design guidance for polished UI implementation.",
-      "description_cn": "官方风格的前端设计指南，用于完善 UI 实现。",
-      "source": "seed",
-      "repo_url": "https://github.com/anthropics/claude-plugins-official",
-      "homepage": "https://github.com/anthropics/claude-plugins-official",
-      "install": "Use Claude plugin marketplace: frontend-design",
-      "category": [
-        "design",
-        "frontend"
-      ],
-      "tags": [
-        "frontend",
-        "ui"
-      ],
-      "stats": {
-        "stars": 0,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 6.0,
-        "freshness": 3.0,
-        "relevance": 5.0,
-        "final": 5.1
-      },
-      "reasons": [
-        "source:seed"
-      ],
-      "security_relevant": 0.0,
-      "discovered_at": "2026-12-01 05:56:25",
-      "updated_at": ""
-    },
-    {
-      "id": "find-skills",
-      "name": "find-skills",
-      "display_name": "Find Skills",
-      "description": "Discover and install agent skills from SkillHub / skills.sh / ClawHub.",
-      "description_cn": "从 SkillHub/skills.sh/ClawHub 发现并安装代理技能。",
-      "source": "seed",
-      "repo_url": "",
-      "homepage": "https://lightmake.site",
-      "install": "local skill: find-skills",
-      "category": [
-        "productivity",
-        "meta"
-      ],
-      "tags": [
-        "skills",
-        "discovery"
-      ],
-      "stats": {
-        "stars": 0,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 6.0,
-        "freshness": 3.0,
-        "relevance": 5.0,
-        "final": 5.1
-      },
-      "reasons": [
-        "source:seed"
-      ],
-      "security_relevant": 0.0,
-      "discovered_at": "2026-12-01 05:56:25",
-      "updated_at": ""
+      "discovered_at": "2026-12-02 13:09:15",
+      "updated_at": "1796198794513"
     }
   ],
-  "total": 75,
-  "last_updated": "2026-12-01T05:56:55",
+  "total": 80,
+  "last_updated": "2026-12-02T13:09:49",
   "by_source": {
-    "skillhub": 56,
+    "skillhub": 63,
     "github": 16,
-    "seed": 3
+    "seed": 1
   },
   "by_category": {
-    "security": 72,
-    "design": 3,
-    "devops": 1,
-    "frontend": 2,
-    "productivity": 1,
-    "meta": 1
+    "security": 79,
+    "design": 2,
+    "frontend": 1
   }
 }
