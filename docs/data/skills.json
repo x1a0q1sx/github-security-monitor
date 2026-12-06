@@ -41,88 +41,32 @@
         "source:github"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-06 12:17:28",
-      "updated_at": "2026-12-06T00:46:41Z"
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-12-06T19:12:25Z"
     },
     {
-      "id": "nsasoft/nsauditor-ai-agent-skill",
-      "name": "nsauditor-ai-agent",
-      "display_name": "nsauditor-ai-agent",
-      "description": "AI Agent Skill for NSAuditor AI — gives any AI coding agent built-in knowledge of NSAuditor's MCP tools, schemas, plugins, and security audit workflows. Works with Claude Code, Cursor, Windsurf, and any MCP-aware agent.",
-      "description_cn": "NSAuditor AI 的 AI 代理技能 — 为任何 AI 编码代理提供 NSAuditor 的 MCP 工具、模式、插件和安全审核工作流程的内置知识。可与 Claude Code、Cursor、Windsurf 和任何 MCP 感知代理配合使用。",
+      "id": "cdmx-in/security-review",
+      "name": "security-review",
+      "display_name": "security-review",
+      "description": "Claude Code skill that runs real security scanners (Semgrep, gitleaks, TruffleHog, Trivy, osv-scanner, ZAP) then verifies every finding against source. SAST, secrets across full git history, SCA, IaC, Supabase/Firebase RLS. One report tagged to OWASP Top 10 2025.",
+      "description_cn": "Claude Code skill that runs real security scanners (Semgrep, gitleaks, TruffleHog, Trivy, osv-scanner, ZAP) then verifies every finding against source. SAST、完整 git 历史记录中的秘密、SCA、IaC、Supabase/Firebase RLS。一份标记为 OWASP Top 10 2025 的报告。",
       "source": "github",
-      "repo_url": "https://github.com/nsasoft/nsauditor-ai-agent-skill",
-      "homepage": "https://github.com/nsasoft/nsauditor-ai-agent-skill",
-      "install": "npx skills add nsasoft/nsauditor-ai-agent-skill -g -y",
+      "repo_url": "https://github.com/cdmx-in/security-review",
+      "homepage": "https://github.com/cdmx-in/security-review",
+      "install": "npx skills add cdmx-in/security-review -g -y",
       "category": [
         "security"
       ],
       "tags": [
-        "ai-agent",
-        "ai-agent-skill",
-        "claude",
         "claude-code",
-        "copilot",
-        "cursor",
-        "cve",
-        "mcp",
-        "mcp-server",
-        "mitre-attack",
-        "model-context-protocol",
-        "network-security",
-        "nsauditor",
-        "nvd",
-        "penetration-testing",
-        "port-scanner",
-        "security-audit",
-        "vulnerability-scanner",
-        "windsurf"
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
+        "security",
+        "security-review"
       ],
       "stats": {
-        "stars": 4,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 3.5,
-        "freshness": 6.0,
-        "relevance": 7.5,
-        "final": 7.66
-      },
-      "reasons": [
-        "stars:4",
-        "security:0.70",
-        "source:github"
-      ],
-      "security_relevant": 0.7,
-      "discovered_at": "2026-12-06 12:17:31",
-      "updated_at": "2026-11-11T20:41:19Z"
-    },
-    {
-      "id": "MSayib/roblox-dev-skill",
-      "name": "roblox-dev",
-      "display_name": "roblox-dev",
-      "description": "An agent skill that turns AI coding assistants into Roblox development experts: Luau, engine APIs, architecture, anti-exploit security, and how to drive Studio's built-in MCP server safely. Version-stamped against a specific Studio/Luau release. Works with Claude Code, Antigravity, Codex, and any Skills-format assistant.",
-      "description_cn": "将 AI 编码助理变成 Roblox 开发专家的代理技能：Luau、引擎 API、架构、反漏洞安全性以及如何安全驱动 Studio 内置的 MCP 服务器。针对特定 Studio/Luau 版本进行版本标记。可与 Claude Code、Antigravity、Codex 和任何技能格式助手配合使用。",
-      "source": "github",
-      "repo_url": "https://github.com/MSayib/roblox-dev-skill",
-      "homepage": "https://github.com/MSayib/roblox-dev-skill",
-      "install": "npx skills add MSayib/roblox-dev-skill -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [
-        "ai-skills",
-        "antigravity-ide",
-        "claude-code",
-        "game-development",
-        "luau",
-        "mcp",
-        "roblox",
-        "roblox-studio"
-      ],
-      "stats": {
-        "stars": 142,
+        "stars": 36,
         "installs": 0,
         "downloads": 0
       },
@@ -133,13 +77,51 @@
         "final": 7.56
       },
       "reasons": [
-        "stars:142",
+        "stars:36",
         "security:0.40",
         "source:github"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-06 12:17:31",
-      "updated_at": "2026-12-05T15:42:58Z"
+      "discovered_at": "2026-12-06 22:25:00",
+      "updated_at": "2026-12-06T17:50:18Z"
+    },
+    {
+      "id": "lufox-digital/security-audit-skill",
+      "name": "security-audit",
+      "display_name": "security-audit",
+      "description": "Agent Skill for PHP security audits - OWASP patterns, vulnerability detection | Claude Code compatible",
+      "description_cn": "PHP 安全审计代理技能 - OWASP 模式、漏洞检测 |兼容克劳德代码",
+      "source": "github",
+      "repo_url": "https://github.com/lufox-digital/security-audit-skill",
+      "homepage": "https://github.com/lufox-digital/security-audit-skill",
+      "install": "npx skills add lufox-digital/security-audit-skill -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "open-standard"
+      ],
+      "stats": {
+        "stars": 59,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 5.0,
+        "freshness": 6.0,
+        "relevance": 6.0,
+        "final": 7.56
+      },
+      "reasons": [
+        "stars:59",
+        "security:0.40",
+        "source:github"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-06 22:25:06",
+      "updated_at": "2026-12-05T21:41:56Z"
     },
     {
       "id": "pezhik/skilltotal",
@@ -193,46 +175,146 @@
         "source:github"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-06 12:17:31",
+      "discovered_at": "2026-12-06 22:25:03",
       "updated_at": "2026-11-25T22:40:15Z"
     },
     {
-      "id": "air-gapped/skills",
-      "name": "skills",
-      "display_name": "skills",
-      "description": "Claude Code plugin marketplace — 78 installable reference skills across vLLM/SGLang inference, Kubernetes & Harvester, GPU host bring-up, observability, security, and agent workflows.",
-      "description_cn": "Claude Code 插件市场 — 78 个可安装的参考技能，涵盖 vLLM/SGLang 推理、Kubernetes 和 Harvester、GPU 主机启动、可观察性、安全性和代理工作流程。",
+      "id": "shahvatsalofficial/vigilsutra",
+      "name": "vigilsutra",
+      "display_name": "vigilsutra",
+      "description": "Open-source, offline-first security and privacy auditor CLI and AI agent skills. Finds secrets, CI/CD, Docker, Kubernetes, Terraform, code and AI-agent risks; SARIF/JSON/Markdown reports. No API key, no telemetry.",
+      "description_cn": "开源、离线优先的安全和隐私审核员 CLI 和 AI 代理技能。查找秘密、CI/CD、Docker、Kubernetes、Terraform、代码和 AI 代理风险； SARIF/JSON/Markdown 报告。没有 API 密钥，没有遥测。",
       "source": "github",
-      "repo_url": "https://github.com/air-gapped/skills",
-      "homepage": "https://github.com/air-gapped/skills",
-      "install": "npx skills add air-gapped/skills -g -y",
+      "repo_url": "https://github.com/shahvatsalofficial/vigilsutra",
+      "homepage": "https://github.com/shahvatsalofficial/vigilsutra",
+      "install": "npx skills add shahvatsalofficial/vigilsutra -g -y",
+      "category": [
+        "security",
+        "devops"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "appsec",
+        "claude-code",
+        "cli",
+        "devsecops",
+        "docker-security",
+        "github-actions-security",
+        "kubernetes-security",
+        "llm-security",
+        "mcp",
+        "privacy",
+        "sarif",
+        "sast",
+        "secret-scanning",
+        "security",
+        "security-audit",
+        "security-scanner",
+        "terraform",
+        "typescript"
+      ],
+      "stats": {
+        "stars": 7,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 6.0,
+        "relevance": 6.75,
+        "final": 7.21
+      },
+      "reasons": [
+        "stars:7",
+        "security:0.55",
+        "source:github"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-12-04T12:39:51Z"
+    },
+    {
+      "id": "gethacked-ai/agent-security-skills",
+      "name": "agent-securitys",
+      "display_name": "agent-securitys",
+      "description": "Eleven defensive security skills for coding agents, with stage routing, opt-in enforcement gates and a one-command installer. MIT licensed.",
+      "description_cn": "编码代理的 11 种防御安全技能，包括阶段路由、选择加入强制门和单命令安装程序。麻省理工学院许可。",
+      "source": "github",
+      "repo_url": "https://github.com/gethacked-ai/agent-security-skills",
+      "homepage": "https://github.com/gethacked-ai/agent-security-skills",
+      "install": "npx skills add gethacked-ai/agent-security-skills -g -y",
       "category": [
         "security"
       ],
       "tags": [
         "agent-skills",
-        "ai-agents",
-        "air-gapped",
-        "anthropic",
+        "agent-skills-format",
+        "ai-security",
+        "appsec",
         "claude-code",
-        "claude-code-marketplace",
-        "claude-code-plugin",
-        "claude-skills",
-        "harvester",
-        "helm",
-        "keda",
-        "kubernetes",
-        "llm",
-        "observability",
-        "openshift",
-        "plugin-marketplace",
-        "secure-boot",
-        "sglang",
-        "skill-marketplace",
-        "vllm"
+        "codex",
+        "copilot",
+        "cryptography",
+        "devops",
+        "gemini-cli",
+        "llm-security",
+        "post-quantum",
+        "security",
+        "supply-chain",
+        "threat-modeling"
       ],
       "stats": {
-        "stars": 8,
+        "stars": 2,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 3.5,
+        "freshness": 6.0,
+        "relevance": 6.75,
+        "final": 7.21
+      },
+      "reasons": [
+        "stars:2",
+        "security:0.55",
+        "source:github"
+      ],
+      "security_relevant": 0.55,
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-12-06T13:20:06Z"
+    },
+    {
+      "id": "catpilotai/catpilot-ai-guardrails",
+      "name": "catpilot-ai-guardrails",
+      "display_name": "catpilot-ai-guardrails",
+      "description": "Open-source guardrails for AI coding agents and assistants: security skills, hooks that block risky commands and enforce company rules on Claude Code, Codex and Copilot CLI, and an MCP server that checks plans against your rules file. MIT, no telemetry. ",
+      "description_cn": "AI 编码代理和助手的开源护栏：安全技能、阻止危险命令并在 Claude Code、Codex 和 Copilot CLI 上执行公司规则的挂钩，以及根据规则文件检查计划的 MCP 服务器。麻省理工学院，没有遥测。",
+      "source": "github",
+      "repo_url": "https://github.com/catpilotai/catpilot-ai-guardrails",
+      "homepage": "https://github.com/catpilotai/catpilot-ai-guardrails",
+      "install": "npx skills add catpilotai/catpilot-ai-guardrails -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "agent-harness",
+        "agent-skills",
+        "ai-agents",
+        "ai-governance",
+        "ai-safety",
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "github-copilot",
+        "mcp",
+        "mcp-server",
+        "secure-by-default",
+        "security-awareness",
+        "vibe-coding"
+      ],
+      "stats": {
+        "stars": 2,
         "installs": 0,
         "downloads": 0
       },
@@ -243,20 +325,20 @@
         "final": 6.75
       },
       "reasons": [
-        "stars:8",
+        "stars:2",
         "security:0.40",
         "source:github"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-06 12:17:31",
-      "updated_at": "2026-11-25T22:45:40Z"
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-11-20T16:00:03Z"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max",
       "name": "ui-ux-pro-max",
       "display_name": "UI UX Pro Max",
       "description": "UI/UX design intelligence — styles, palettes, typography, UX guidelines across 22 stacks.",
-      "description_cn": "UI/UX 设计智能 — 跨 22 个堆栈的样式、调色板、版式、UX 指南。",
+      "description_cn": "UI/UX 设计智能 — 22 个堆栈中的样式、调色板、排版、UX 指南。",
       "source": "seed",
       "repo_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "homepage": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
@@ -286,34 +368,34 @@
         "source:seed"
       ],
       "security_relevant": 0.0,
-      "discovered_at": "2026-12-06 12:17:16",
+      "discovered_at": "2026-12-06 22:24:55",
       "updated_at": ""
     },
     {
-      "id": "enesozveren/security-hardening-skill",
-      "name": "security-hardening",
-      "display_name": "security-hardening",
-      "description": "Security assessment & hardening skill for Claude Code and AI coding agents — 37 controls, independent verification, sandbox-tested fixes",
-      "description_cn": "Claude Code 和 AI 编码代理的安全评估和强化技能 — 37 个控件、独立验证、沙箱测试修复",
+      "id": "agenvoy/skill-go-vuln-scan",
+      "name": "skill-go-vuln-scan",
+      "display_name": "skill-go-vuln-scan",
+      "description": "An agent skill for Go vulnerability scanning with unified SARIF from five scanners, tracked-file isolation, and per-finding triage",
+      "description_cn": "使用来自五个扫描仪的统一 SARIF、跟踪文件隔离和每次发现分类进行 Go 漏洞扫描的代理技能",
       "source": "github",
-      "repo_url": "https://github.com/enesozveren/security-hardening-skill",
-      "homepage": "https://github.com/enesozveren/security-hardening-skill",
-      "install": "npx skills add enesozveren/security-hardening-skill -g -y",
+      "repo_url": "https://github.com/agenvoy/skill-go-vuln-scan",
+      "homepage": "https://github.com/agenvoy/skill-go-vuln-scan",
+      "install": "npx skills add agenvoy/skill-go-vuln-scan -g -y",
       "category": [
         "security"
       ],
       "tags": [
-        "ai-agents",
-        "appsec",
-        "claude-code",
-        "claude-skills",
+        "agent-skills",
+        "agentskills",
+        "ai-generate",
+        "claude-code-skills",
         "devsecops",
-        "llm-security",
-        "owasp",
+        "golang",
+        "sarif",
+        "sast",
         "security",
-        "security-audit",
-        "static-analysis",
-        "supabase"
+        "security-tools",
+        "vulnerability-scanner"
       ],
       "stats": {
         "stars": 1,
@@ -332,8 +414,8 @@
         "source:github"
       ],
       "security_relevant": 0.55,
-      "discovered_at": "2026-12-06 12:17:26",
-      "updated_at": "2026-12-01T10:20:36Z"
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-11-29T23:10:47Z"
     },
     {
       "id": "morluto/rea",
@@ -371,7 +453,7 @@
         "typescript"
       ],
       "stats": {
-        "stars": 490927,
+        "stars": 491376,
         "installs": 0,
         "downloads": 0
       },
@@ -382,30 +464,34 @@
         "final": 6.0
       },
       "reasons": [
-        "stars:490927",
+        "stars:491376",
         "source:github"
       ],
       "security_relevant": 0.25,
-      "discovered_at": "2026-12-06 12:17:28",
-      "updated_at": "2026-12-06T12:14:41Z"
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-12-06T22:23:51Z"
     },
     {
-      "id": "kerlos/cve-monitor",
-      "name": "cve-monitor",
-      "display_name": "cve-monitor",
-      "description": "cve-monitor: Agent Skill that watches your dependencies, servers and containers for critical/exploited CVEs (Windows, macOS, Linux)",
-      "description_cn": "cve-monitor：代理技能，用于监视您的依赖项、服务器和容器中是否存在关键/被利用的 CVE（Windows、macOS、Linux）",
+      "id": "ChristosTh/secure-a2a",
+      "name": "secure-a2a",
+      "display_name": "secure-a2a",
+      "description": "Secure agent-to-agent (A2A) messaging between personal AI assistants: signed requests, human approval, prompt-injection containment. A skill for Claude or any AI coding tool, and a plain guide.",
+      "description_cn": "个人人工智能助理之间安全的代理到代理 (A2A) 消息传递：签名请求、人工批准、即时注入遏制。克劳德或任何人工智能编码工具的技能，以及简单的指南。",
       "source": "github",
-      "repo_url": "https://github.com/kerlos/cve-monitor",
-      "homepage": "https://github.com/kerlos/cve-monitor",
-      "install": "npx skills add kerlos/cve-monitor -g -y",
+      "repo_url": "https://github.com/ChristosTh/secure-a2a",
+      "homepage": "https://github.com/ChristosTh/secure-a2a",
+      "install": "npx skills add ChristosTh/secure-a2a -g -y",
       "category": [
         "security"
       ],
       "tags": [
+        "a2a",
+        "a2a-communication",
+        "a2a-protocol",
+        "a2a-security",
         "agent-skills",
-        "claude-skills",
-        "cve",
+        "agent-to-agent",
+        "ai-agents",
         "security"
       ],
       "stats": {
@@ -425,41 +511,8 @@
         "source:github"
       ],
       "security_relevant": 0.4,
-      "discovered_at": "2026-12-06 12:17:26",
-      "updated_at": "2026-12-06T05:49:39Z"
-    },
-    {
-      "id": "gadievron/raptor",
-      "name": "raptor",
-      "display_name": "raptor",
-      "description": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.",
-      "description_cn": "Raptor 将 Claude Code 转变为通用 AI 进攻/防御安全代理。通过使用 Claude.md 并创建规则、子代理和技能，并协调安全工具的使用，我们配置代理以进行对抗性思维，并执行研究或攻击/防御操作。",
-      "source": "github",
-      "repo_url": "https://github.com/gadievron/raptor",
-      "homepage": "https://github.com/gadievron/raptor",
-      "install": "npx skills add gadievron/raptor -g -y",
-      "category": [
-        "security"
-      ],
-      "tags": [],
-      "stats": {
-        "stars": 4090,
-        "installs": 0,
-        "downloads": 0
-      },
-      "scores": {
-        "popularity": 8.0,
-        "freshness": 6.0,
-        "relevance": 5.25,
-        "final": 5.49
-      },
-      "reasons": [
-        "stars:4090",
-        "source:github"
-      ],
-      "security_relevant": 0.25,
-      "discovered_at": "2026-12-06 12:17:31",
-      "updated_at": "2026-12-06T08:14:43Z"
+      "discovered_at": "2026-12-06 22:25:03",
+      "updated_at": "2026-12-06T19:15:54Z"
     },
     {
       "id": "zhuyansen/awesome-claude-video-skills",
@@ -487,7 +540,7 @@
         "video"
       ],
       "stats": {
-        "stars": 3448,
+        "stars": 3468,
         "installs": 0,
         "downloads": 0
       },
@@ -498,12 +551,152 @@
         "final": 5.49
       },
       "reasons": [
-        "stars:3448",
+        "stars:3468",
         "source:github"
       ],
       "security_relevant": 0.25,
-      "discovered_at": "2026-12-06 12:17:31",
-      "updated_at": "2026-12-06T12:07:25Z"
+      "discovered_at": "2026-12-06 22:25:00",
+      "updated_at": "2026-12-06T22:13:51Z"
+    },
+    {
+      "id": "gadievron/raptor",
+      "name": "raptor",
+      "display_name": "raptor",
+      "description": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.",
+      "description_cn": "Raptor 将 Claude Code 转变为通用 AI 进攻/防御安全代理。通过使用 Claude.md 并创建规则、子代理和技能，并协调安全工具的使用，我们配置代理以进行对抗性思维，并执行研究或攻击/防御操作。",
+      "source": "github",
+      "repo_url": "https://github.com/gadievron/raptor",
+      "homepage": "https://github.com/gadievron/raptor",
+      "install": "npx skills add gadievron/raptor -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [],
+      "stats": {
+        "stars": 4094,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 8.0,
+        "freshness": 6.0,
+        "relevance": 5.25,
+        "final": 5.49
+      },
+      "reasons": [
+        "stars:4094",
+        "source:github"
+      ],
+      "security_relevant": 0.25,
+      "discovered_at": "2026-12-06 22:25:06",
+      "updated_at": "2026-12-06T20:45:41Z"
+    },
+    {
+      "id": "olerast67/claude-site-security",
+      "name": "claude-site-security",
+      "display_name": "claude-site-security",
+      "description": "Claude Code skill that audits AI-built (vibe-coded) websites, Telegram bots and VPS: leaked keys, missing auth, XSS, hallucinated packages, exposed files, server hardening. 214 code rules, 508-item checklists, P0-P2 report. EN/RU.",
+      "description_cn": "Claude Code 技能，用于审核 AI 构建（vibe 编码）网站、Telegram 机器人和 VPS：泄露密钥、缺少身份验证、XSS、幻觉包、暴露文件、服务器强化。 214 条代码规则、508 项检查表、P0-P2 报告。英语/俄语。",
+      "source": "github",
+      "repo_url": "https://github.com/olerast67/claude-site-security",
+      "homepage": "https://github.com/olerast67/claude-site-security",
+      "install": "npx skills add olerast67/claude-site-security -g -y",
+      "category": [
+        "security"
+      ],
+      "tags": [
+        "152-fz",
+        "agent-skills",
+        "ai-generated-code",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "devsecops",
+        "nextjs",
+        "nextjs-security",
+        "owasp",
+        "python",
+        "secret-scanning",
+        "security-audit",
+        "security-scanner",
+        "security-tools",
+        "supply-chain-security",
+        "telegram-bot",
+        "vibe-coding",
+        "vps-security"
+      ],
+      "stats": {
+        "stars": 0,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 0.5,
+        "freshness": 6.0,
+        "relevance": 6.0,
+        "final": 5.13
+      },
+      "reasons": [
+        "security:0.40",
+        "source:github"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-06 22:25:00",
+      "updated_at": "2026-12-06T20:41:24Z"
+    },
+    {
+      "id": "aksheyw/claude-code-ship-gate",
+      "name": "claude-code-ship-gate",
+      "display_name": "claude-code-ship-gate",
+      "description": "Pre-push quality gate for Claude Code that runs above git, so git push --no-verify can't skip it. Tests, code review, security, and a secret scan must pass before any push to your protected branch. Run /shipgate, or say 'ship it'.",
+      "description_cn": "为在 git 之上运行的 Claude Code 预先推送质量门，因此 git push --no-verify 无法跳过它。在向受保护的分支推送任何内容之前，必须通过测试、代码审查、安全性和秘密扫描。运行 /shipgate，或者说“运送它”。",
+      "source": "github",
+      "repo_url": "https://github.com/aksheyw/claude-code-ship-gate",
+      "homepage": "https://github.com/aksheyw/claude-code-ship-gate",
+      "install": "npx skills add aksheyw/claude-code-ship-gate -g -y",
+      "category": [
+        "security",
+        "git"
+      ],
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "ci",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-plugins",
+        "claude-skills",
+        "code-review",
+        "developer-tools",
+        "git-hooks",
+        "guardrails",
+        "hooks",
+        "pre-push",
+        "quality-gate",
+        "quality-gates",
+        "secret-scanning",
+        "security"
+      ],
+      "stats": {
+        "stars": 0,
+        "installs": 0,
+        "downloads": 0
+      },
+      "scores": {
+        "popularity": 0.5,
+        "freshness": 6.0,
+        "relevance": 6.0,
+        "final": 5.13
+      },
+      "reasons": [
+        "security:0.40",
+        "source:github"
+      ],
+      "security_relevant": 0.4,
+      "discovered_at": "2026-12-06 22:25:00",
+      "updated_at": "2026-12-03T18:21:48Z"
     },
     {
       "id": "anthropics/frontend-design",
@@ -538,7 +731,7 @@
         "source:seed"
       ],
       "security_relevant": 0.0,
-      "discovered_at": "2026-12-06 12:17:16",
+      "discovered_at": "2026-12-06 22:24:55",
       "updated_at": ""
     },
     {
@@ -574,20 +767,22 @@
         "source:seed"
       ],
       "security_relevant": 0.0,
-      "discovered_at": "2026-12-06 12:17:16",
+      "discovered_at": "2026-12-06 22:24:55",
       "updated_at": ""
     }
   ],
-  "total": 13,
-  "last_updated": "2026-12-06T12:17:37",
+  "total": 17,
+  "last_updated": "2026-12-06T22:25:15",
   "by_source": {
-    "github": 10,
+    "github": 14,
     "seed": 3
   },
   "by_category": {
-    "security": 10,
+    "security": 14,
+    "devops": 1,
     "design": 2,
     "frontend": 2,
+    "git": 1,
     "productivity": 1,
     "meta": 1
   }
